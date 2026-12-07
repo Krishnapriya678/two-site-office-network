@@ -1,0 +1,124 @@
+
+=================================================
+TESTING AND VERIFICATION
+TWO-SITE OFFICE NETWORK PROJECT
+=================================================
+
+1. VLAN VERIFICATION
+
+Command:
+show vlan brief
+
+Purpose:
+To verify VLAN 10 and VLAN 20 creation
+and access port assignments.
+
+
+2. TRUNK VERIFICATION
+
+Command:
+show interfaces trunk
+
+Purpose:
+To verify trunk connectivity between
+the router and Layer 2 switch.
+
+
+3. ROUTER INTERFACE VERIFICATION
+
+Command:
+show ip interface brief
+
+Purpose:
+To verify router physical interfaces and
+VLAN subinterfaces are operational.
+
+
+4. OSPF CONFIGURATION VERIFICATION
+
+Command:
+show ip protocols
+
+Purpose:
+To verify OSPF process configuration,
+advertised networks and routing information.
+
+5. OSPF NEIGHBOR VERIFICATION
+
+Command:
+show ip ospf neighbor
+
+Purpose:
+To verify OSPF neighbor adjacency between
+Router1 and Router2.
+
+6. ROUTING TABLE VERIFICATION
+
+Command:
+show ip route
+
+Purpose:
+To verify directly connected networks
+and OSPF-learned remote network routes.
+
+Expected Result:
+Routes learned through OSPF should be
+identified by the code "O" in the routing table.
+
+7. WAN CONNECTIVITY TEST
+
+Source: Router1
+Destination: 10.0.12.2
+
+Command:
+ping 10.0.12.2
+
+Purpose:
+To verify IP connectivity between
+Router1 and Router2 through the WAN link.
+
+8. INTER-VLAN CONNECTIVITY TEST
+
+Source: 10.1.10.11
+Destination: 10.1.20.11
+
+Purpose:
+Verify communication between VLAN 10
+and VLAN 20 within Site 1.
+
+Command:
+ping 10.1.20.11
+
+9. INTER-SITE CONNECTIVITY TEST
+
+Source: 10.1.10.11
+Destination: 10.2.10.11
+
+Purpose:
+Verify communication between Site 1
+and Site 2.
+
+
+10. CROSS-SITE INTER-VLAN TEST
+
+Source: 10.1.20.11
+Destination: 10.2.10.11
+
+Purpose:
+Verify communication between different
+VLANs across both sites.
+
+Command:
+ping 10.2.10.11
+
+TEST RESULTS
+
+Record the actual result of each test:
+PASS / FAIL
+
+Do not mark a test PASS until it has
+been successfully verified.
+
+=================================================
+END OF TESTING DOCUMENTATION
+=================================================
